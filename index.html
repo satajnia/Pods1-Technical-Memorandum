@@ -1,0 +1,456 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comprehensive Technical Memorandum v3.0 — Minimum Viable Pod (MVP): Resilient Biomimetic Habitat</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .font-mono-tech {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    /* Exact A4 Portrait Print Configuration */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+      html, body {
+        background: #ffffff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .doc-wrapper {
+        max-width: none !important;
+        padding: 0 !important;
+        gap: 0 !important;
+        display: block !important;
+      }
+      .a4-sheet {
+        width: 210mm !important;
+        height: 297mm !important;
+        min-height: 297mm !important;
+        max-height: 297mm !important;
+        margin: 0 !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 15mm 16mm !important;
+        page-break-after: always !important;
+        break-after: page !important;
+        overflow: hidden !important;
+      }
+      .a4-sheet:last-child {
+        page-break-after: auto !important;
+        break-after: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-800 antialiased pt-16 pb-12">
+
+  <!-- Fixed Top Action Bar -->
+  <header class="no-print fixed top-0 inset-x-0 z-50 bg-slate-950/95 backdrop-blur-md border-b border-slate-800 px-4 py-3 flex items-center justify-between gap-3">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <span class="bg-teal-600 text-white text-xs font-bold px-2.5 py-0.5 rounded-full shrink-0">v3.0 MVP</span>
+      <span class="text-slate-100 text-xs sm:text-sm font-semibold truncate">Comprehensive Technical Memorandum v3.0 — Minimum Viable Pod (MVP): Resilient Biomimetic Habitat</span>
+    </div>
+    <button onclick="window.print()" class="bg-gradient-to-r from-teal-600 to-sky-600 hover:from-teal-500 hover:to-sky-500 active:scale-95 transition text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl shadow-lg flex items-center gap-2 shrink-0 cursor-pointer">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3"/>
+      </svg>
+      <span>Save as PDF</span>
+    </button>
+  </header>
+
+  <!-- 7-Page A4 Document Container -->
+  <main class="doc-wrapper max-w-4xl mx-auto px-3 sm:px-6 flex flex-col gap-6">
+
+    <!-- ==================== PAGE 1: EXECUTIVE COVER ==================== -->
+    <section class="a4-sheet bg-gradient-to-br from-slate-950 via-teal-950 to-slate-900 text-slate-100 rounded-2xl p-6 sm:p-12 shadow-2xl flex flex-col justify-between min-h-[540px]">
+      <div>
+        <div class="inline-block border border-teal-400/40 bg-teal-950/60 text-teal-300 font-mono-tech text-xs px-3 py-1.5 rounded-md uppercase tracking-wider mb-6">
+          Architectural &amp; Engineering Pre-Design · Ed. 2026
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight mb-5">
+          MINIMUM VIABLE POD (MVP)<br>
+          <span class="text-teal-300">RESILIENT BIOMIMETIC HABITAT</span>
+        </h1>
+        <p class="text-slate-300 text-sm sm:text-lg leading-relaxed max-w-2xl mb-8">
+          Comprehensive Technical Memorandum for a 12-level terraced frustum-cone habitat enclosed under a pressurized ETFE dome, featuring AI-driven energy/water self-sufficiency and extreme regulatory compliance for multigenerational infrastructure.
+        </p>
+
+        <!-- 4 Key Metric Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-6 border-t border-white/15">
+          <div class="bg-white/5 border border-white/10 rounded-xl p-4">
+            <div class="text-xs uppercase tracking-wider text-slate-400 mb-1">Base Configuration (1 Pod)</div>
+            <div class="font-mono-tech text-lg sm:text-xl font-bold text-teal-300">12 Levels · Ø 105 m</div>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-xl p-4">
+            <div class="text-xs uppercase tracking-wider text-slate-400 mb-1">Residential &amp; Parking</div>
+            <div class="font-mono-tech text-lg sm:text-xl font-bold text-teal-300">195 Units / 517 Spaces</div>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-xl p-4">
+            <div class="text-xs uppercase tracking-wider text-slate-400 mb-1">Indoor Green Space</div>
+            <div class="font-mono-tech text-lg sm:text-xl font-bold text-teal-300">&gt; 16,400 m² / Pod</div>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-xl p-4">
+            <div class="text-xs uppercase tracking-wider text-slate-400 mb-1">Design Service Life</div>
+            <div class="font-mono-tech text-lg sm:text-xl font-bold text-teal-300">&gt; 200 Years (UHPFRC)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-5 mt-8 border-t border-white/15 flex items-center justify-between text-xs text-slate-400">
+        <span>Minimum Viable Pod (MVP) · Technical Document</span>
+        <span class="font-mono-tech font-bold text-teal-300">Page 1 of 7</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 2: TABLE OF CONTENTS ==================== -->
+    <section id="toc" class="a4-sheet bg-white rounded-2xl p-6 sm:p-10 shadow-xl flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between border-b-2 border-teal-700 pb-2 mb-6 text-xs font-semibold uppercase tracking-wider text-slate-500">
+          <span>Technical Memorandum v3.0 · Minimum Viable Pod</span>
+          <span class="text-teal-700">Table of Contents</span>
+        </div>
+
+        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 pb-3 mb-4 border-b border-slate-200 flex items-center gap-3">
+          <span class="bg-teal-700 text-white font-mono-tech text-sm px-2.5 py-1 rounded">00</span>
+          <span>Table of Contents</span>
+        </h2>
+
+        <p class="text-sm text-slate-600 mb-5 leading-relaxed">
+          This consolidated engineering dossier defines the geometric, structural, energetic, climatic, and regulatory specifications of the <strong>Minimum Viable Pod (MVP)</strong>, engineered as a standardized modular habitat deployable standalone or in a 4-biome tangent network (Rock, Sand, Lake, and Sea).
+        </p>
+
+        <nav class="divide-y divide-dashed divide-slate-300">
+          <a href="#sec-1" class="py-3 flex items-baseline justify-between gap-4 hover:text-teal-700 transition group">
+            <span class="text-sm sm:text-base font-medium text-slate-800 group-hover:text-teal-700"><strong class="font-bold text-slate-950">01.</strong> Terraced Frustum-Cone Geometry &amp; Architectural Program</span>
+            <span class="font-mono-tech text-xs sm:text-sm font-bold text-teal-700 shrink-0">Page 3</span>
+          </a>
+          <a href="#sec-2" class="py-3 flex items-baseline justify-between gap-4 hover:text-teal-700 transition group">
+            <span class="text-sm sm:text-base font-medium text-slate-800 group-hover:text-teal-700"><strong class="font-bold text-slate-950">02.</strong> Energy Balance, Mobile PV Sunflower &amp; Closed Water Cycle</span>
+            <span class="font-mono-tech text-xs sm:text-sm font-bold text-teal-700 shrink-0">Page 4</span>
+          </a>
+          <a href="#sec-3" class="py-3 flex items-baseline justify-between gap-4 hover:text-teal-700 transition group">
+            <span class="text-sm sm:text-base font-medium text-slate-800 group-hover:text-teal-700"><strong class="font-bold text-slate-950">03.</strong> Advanced Construction Materials &amp; Modular Industrialization</span>
+            <span class="font-mono-tech text-xs sm:text-sm font-bold text-teal-700 shrink-0">Page 4</span>
+          </a>
+          <a href="#sec-4" class="py-3 flex items-baseline justify-between gap-4 hover:text-teal-700 transition group">
+            <span class="text-sm sm:text-base font-medium text-slate-800 group-hover:text-teal-700"><strong class="font-bold text-slate-950">04.</strong> Fire Safety Engineering (Euroclass A1) &amp; Step-Free Evacuation</span>
+            <span class="font-mono-tech text-xs sm:text-sm font-bold text-teal-700 shrink-0">Page 5</span>
+          </a>
+          <a href="#sec-5" class="py-3 flex items-baseline justify-between gap-4 hover:text-teal-700 transition group">
+            <span class="text-sm sm:text-base font-medium text-slate-800 group-hover:text-teal-700"><strong class="font-bold text-slate-950">05.</strong> Seismic Engineering (Men-Shin) &amp; Biome-Adaptive Foundations</span>
+            <span class="font-mono-tech text-xs sm:text-sm font-bold text-teal-700 shrink-0">Page 5</span>
+          </a>
+          <a href="#sec-6" class="py-3 flex items-baseline justify-between gap-4 hover:text-teal-700 transition group">
+            <span class="text-sm sm:text-base font-medium text-slate-800 group-hover:text-teal-700"><strong class="font-bold text-slate-950">06.</strong> Extreme Cold Engineering: Snow, Ice &amp; Sub-Zero Temperatures</span>
+            <span class="font-mono-tech text-xs sm:text-sm font-bold text-teal-700 shrink-0">Page 6</span>
+          </a>
+          <a href="#sec-7" class="py-3 flex items-baseline justify-between gap-4 hover:text-teal-700 transition group">
+            <span class="text-sm sm:text-base font-medium text-slate-800 group-hover:text-teal-700"><strong class="font-bold text-slate-950">07.</strong> High-Performance Acoustics &amp; ICAO / IALA Obstruction Lighting</span>
+            <span class="font-mono-tech text-xs sm:text-sm font-bold text-teal-700 shrink-0">Page 6</span>
+          </a>
+          <a href="#sec-8" class="py-3 flex items-baseline justify-between gap-4 hover:text-teal-700 transition group">
+            <span class="text-sm sm:text-base font-medium text-slate-800 group-hover:text-teal-700"><strong class="font-bold text-slate-950">08.</strong> Shielded Telecoms (FTTR, Li-Fi, RFoG), Lightning &amp; Zero-Waste</span>
+            <span class="font-mono-tech text-xs sm:text-sm font-bold text-teal-700 shrink-0">Page 7</span>
+          </a>
+        </nav>
+
+        <div class="mt-6 bg-teal-50 border-l-4 border-teal-700 rounded-r-xl p-4 text-xs sm:text-sm text-slate-700">
+          <div class="font-bold text-teal-800 mb-1">Feasibility Synthesis &amp; Engineering Benchmarks</div>
+          The Minimum Viable Pod unifies technologies already proven in mission-critical global landmarks into an everyday residential module: pressurized ETFE envelopes and climate-controlled indoor waterfalls (<em>Jewel Changi</em>), PoE/optical lighting and net-positive energy (<em>The Edge</em>), closed life-support loops (<em>Biosphere 2 / ISS</em>), and base seismic isolation (<em>Japanese Men-Shin standard</em>).
+        </div>
+      </div>
+
+      <div class="pt-3 mt-6 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
+        <span>Minimum Viable Pod (MVP) · Technical Document</span>
+        <span class="font-mono-tech font-bold text-teal-700">Page 2 of 7</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: SECTION 01 ==================== -->
+    <section id="sec-1" class="a4-sheet bg-white rounded-2xl p-6 sm:p-10 shadow-xl flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between border-b-2 border-teal-700 pb-2 mb-5 text-xs font-semibold uppercase tracking-wider text-slate-500">
+          <span>Technical Memorandum v3.0 · Minimum Viable Pod</span>
+          <span class="text-teal-700">01 · Geometry &amp; Program</span>
+        </div>
+
+        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 pb-2 mb-3 border-b border-slate-200 flex items-center gap-2.5">
+          <span class="bg-teal-700 text-white font-mono-tech text-xs px-2 py-1 rounded">01</span>
+          <span>Terraced Frustum-Cone Geometry &amp; Architectural Program</span>
+        </h2>
+
+        <p class="text-xs sm:text-sm text-slate-700 mb-4 leading-relaxed">
+          The structure follows a uniform stepped conical profile from grade <code class="bg-slate-100 px-1.5 py-0.5 rounded font-mono-tech text-xs">0.0 m</code> up to <code class="bg-slate-100 px-1.5 py-0.5 rounded font-mono-tech text-xs">+35.2 m</code> (with the zenithal dome reaching <code class="bg-slate-100 px-1.5 py-0.5 rounded font-mono-tech text-xs">+48.5 m</code>). Through a constant radial setback of <strong>-2.15 m per level</strong>, every ring—including all three lower parking decks—features <strong>4.0 m wide landscaped perimeter belts completely open to overhead zenithal daylight</strong> beneath the ETFE dome.
+        </p>
+
+        <h3 class="text-sm font-bold text-teal-800 mb-2">1.1 Floor Area &amp; Capacity Schedule per Pod</h3>
+        <div class="overflow-x-auto border border-slate-200 rounded-xl mb-4">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="bg-slate-900 text-white">
+                <th class="p-2.5 font-semibold">Level / Elevation (Y)</th>
+                <th class="p-2.5 font-semibold">Primary Use</th>
+                <th class="p-2.5 font-semibold">Outer Radius</th>
+                <th class="p-2.5 font-semibold">Net Area</th>
+                <th class="p-2.5 font-semibold">Capacity / Allocation</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <tr>
+                <td class="p-2.5 font-semibold text-slate-900">Level 0 (0.0 m)</td>
+                <td class="p-2.5">Parking + 4.0 m Garden + Road Exit</td>
+                <td class="p-2.5 font-mono-tech">49.80 m</td>
+                <td class="p-2.5 font-mono-tech">~5,650 m²</td>
+                <td class="p-2.5"><strong>188 spaces</strong> (30 m²/space incl. aisles)</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="p-2.5 font-semibold text-slate-900">Level 1 (+3.2 m)</td>
+                <td class="p-2.5">Parking + 4.0 m Garden + Road Exit</td>
+                <td class="p-2.5 font-mono-tech">47.65 m</td>
+                <td class="p-2.5 font-mono-tech">~5,120 m²</td>
+                <td class="p-2.5"><strong>170 spaces</strong> + fast EV charging</td>
+              </tr>
+              <tr>
+                <td class="p-2.5 font-semibold text-slate-900">Level 2 (+6.4 m)</td>
+                <td class="p-2.5">Parking + 4.0 m Garden + Logistics</td>
+                <td class="p-2.5 font-mono-tech">45.50 m</td>
+                <td class="p-2.5 font-mono-tech">~4,770 m²</td>
+                <td class="p-2.5"><strong>159 spaces</strong> + micromobility hub</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="p-2.5 font-semibold text-slate-900">Levels 3–11 (+9.6 to +35.2 m)</td>
+                <td class="p-2.5">9 Modular Residential Rings</td>
+                <td class="p-2.5 font-mono-tech">43.35 → 26.15 m</td>
+                <td class="p-2.5 font-mono-tech">~11,700 m²</td>
+                <td class="p-2.5"><strong>195 standard units</strong> of 60 m² each</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="text-sm font-bold text-teal-800 mb-2">1.2 Spatial Layout, Step-Free Access &amp; Active Optics</h3>
+        <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-700">
+          <li><strong>Surplus Parking Ratio (2.65 spaces/unit):</strong> The 517 total spaces guarantee 2 dedicated spaces per residence (390 spaces) plus a <strong>127-space surplus</strong> for visitors, technical staff, and shared fleet vehicles.</li>
+          <li><strong>2.0 m Radial Landscaped Corridors:</strong> Separate every 60 m² residential module, functioning simultaneously as cross-walkways linking the inner ramp to the 4.0 m perimeter garden, acoustic isolation joints, and wet firebreaks.</li>
+          <li><strong>Continuous Helical Boulevard-Ramp (8.0 m wide):</strong> Connects all 12 levels without a single step, enabling seamless movement for pedestrians, wheelchairs, light service vehicles, and autonomous cleaning robots.</li>
+          <li><strong>Reflective Films &amp; Central Prismatic Mast:</strong> Common ceilings and walls incorporate specular films (&gt;92% reflectivity) that, paired with AI-guided optical panels on the dome and the central hydraulic misting mast, amplify natural daylight on overcast days and cool the atrium over the central pond (Ø 28 m).</li>
+        </ul>
+      </div>
+
+      <div class="pt-3 mt-5 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
+        <span>Minimum Viable Pod (MVP) · Technical Document</span>
+        <span class="font-mono-tech font-bold text-teal-700">Page 3 of 7</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 4: SECTIONS 02 & 03 ==================== -->
+    <section id="sec-2" class="a4-sheet bg-white rounded-2xl p-6 sm:p-10 shadow-xl flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between border-b-2 border-teal-700 pb-2 mb-5 text-xs font-semibold uppercase tracking-wider text-slate-500">
+          <span>Technical Memorandum v3.0 · Minimum Viable Pod</span>
+          <span class="text-teal-700">02 · Energy &amp; Water | 03 · Materials</span>
+        </div>
+
+        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 pb-2 mb-3 border-b border-slate-200 flex items-center gap-2.5">
+          <span class="bg-teal-700 text-white font-mono-tech text-xs px-2 py-1 rounded">02</span>
+          <span>Energy Balance, Mobile PV Sunflower &amp; Closed Water Cycle</span>
+        </h2>
+
+        <p class="text-xs sm:text-sm text-slate-700 mb-3 leading-relaxed">
+          Instead of covering the entire dome with fixed opaque panels, the Pod integrates a <strong>Mobile PV Sunflower</strong>: an articulated 2,400 m² sail of high-efficiency bifacial solar panels (&gt;23%) gliding along structural dome ribs to track the sun via AI. This boosts energy yield by 35% while keeping the dome unobstructed for natural zenithal daylight.
+        </p>
+
+        <div class="overflow-x-auto border border-slate-200 rounded-xl mb-5">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="bg-slate-900 text-white">
+                <th class="p-2.5 font-semibold">Resource / System</th>
+                <th class="p-2.5 font-semibold">Annual Generation / Capture</th>
+                <th class="p-2.5 font-semibold">Total Demand (incl. HVAC)</th>
+                <th class="p-2.5 font-semibold">Net Annual Balance per Pod</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <tr>
+                <td class="p-2.5 font-semibold text-slate-900">Electricity (Sunny Climate)</td>
+                <td class="p-2.5 font-mono-tech">1,150,000 kWh/yr (600 kWp)</td>
+                <td class="p-2.5 font-mono-tech">630,000 kWh/yr (COP 4.5)</td>
+                <td class="p-2.5 text-teal-800 font-bold">+520,000 kWh/yr (Net Surplus)</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="p-2.5 font-semibold text-slate-900">Electricity (Overcast Climate)</td>
+                <td class="p-2.5 font-mono-tech">660,000 kWh/yr</td>
+                <td class="p-2.5 font-mono-tech">650,000 kWh/yr</td>
+                <td class="p-2.5 text-teal-800 font-bold">100% Self-Sufficient (w/ storage)</td>
+              </tr>
+              <tr>
+                <td class="p-2.5 font-semibold text-slate-900">Water (Rain + Condensation)</td>
+                <td class="p-2.5 font-mono-tech">6,900 m³/yr + 92% greywater loop</td>
+                <td class="p-2.5 font-mono-tech">11,500 m³/yr (65 L/person/day)</td>
+                <td class="p-2.5 text-teal-800 font-bold">Self-Sufficient / Sea Pod Network</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="sec-3" class="text-lg sm:text-xl font-extrabold text-slate-900 pb-2 mb-3 border-b border-slate-200 flex items-center gap-2.5">
+          <span class="bg-teal-700 text-white font-mono-tech text-xs px-2 py-1 rounded">03</span>
+          <span>Advanced Construction Materials &amp; Modular Industrialization</span>
+        </h2>
+
+        <p class="text-xs sm:text-sm text-slate-700 mb-3 leading-relaxed">
+          To achieve a design service life exceeding <strong>200 years</strong> in aggressive environments (including marine salt spray) with minimal dead load, conventional reinforced concrete is replaced by dry-assembled advanced composites:
+        </p>
+
+        <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-700">
+          <li><strong>Primary Structure (UHPFRC + EN 1.4462 Duplex Stainless Steel):</strong> Stepped rings precast in <em>Ultra-High Performance Fiber-Reinforced Concrete</em> (3x compressive strength, 60% lighter, near-zero porosity) supported on EN 1.4462 duplex stainless steel tubular columns.</li>
+          <li><strong>Floor Slabs &amp; Movable Partitions (Volcanic Basalt Fiber + Silica Aerogel):</strong> Residential pods and 1.5 m modular sliding partitions built from volcanic basalt fiber composites (non-combustible &gt;1,000 °C) with silica aerogel thermal/acoustic cores.</li>
+          <li><strong>Transparent Dome (Multi-Layer Low-E ETFE + Titanium-Aluminum Ribs):</strong> Pressurized ethylene-tetrafluoroethylene cushions with Low-E optical coatings, self-cleaning lotus effect, and less than 1% of the weight of equivalent glass.</li>
+        </ul>
+      </div>
+
+      <div class="pt-3 mt-5 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
+        <span>Minimum Viable Pod (MVP) · Technical Document</span>
+        <span class="font-mono-tech font-bold text-teal-700">Page 4 of 7</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 5: SECTIONS 04 & 05 ==================== -->
+    <section id="sec-4" class="a4-sheet bg-white rounded-2xl p-6 sm:p-10 shadow-xl flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between border-b-2 border-teal-700 pb-2 mb-5 text-xs font-semibold uppercase tracking-wider text-slate-500">
+          <span>Technical Memorandum v3.0 · Minimum Viable Pod</span>
+          <span class="text-teal-700">04 · Fire Safety | 05 · Seismic Design</span>
+        </div>
+
+        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 pb-2 mb-3 border-b border-slate-200 flex items-center gap-2.5">
+          <span class="bg-teal-700 text-white font-mono-tech text-xs px-2 py-1 rounded">04</span>
+          <span>Fire Safety Engineering (Euroclass A1) &amp; Step-Free Evacuation</span>
+        </h2>
+
+        <ul class="list-disc pl-5 space-y-2 text-xs sm:text-sm text-slate-700 mb-6">
+          <li><strong>Total Non-Combustibility (Euroclass A1 / A2-s1,d0):</strong> All reflective films, micro-perforated acoustic panels, and modular partitions are certified for zero toxic smoke emission and zero flaming droplets.</li>
+          <li><strong>High-Pressure Water Mist Suppression:</strong> All three parking decks feature fine water-mist networks fed from the central pond reservoir, specifically engineered to suppress EV lithium-ion battery thermal runaway fires without flooding.</li>
+          <li><strong>Natural Zenithal Smoke &amp; Heat Exhaust (SHEVS):</strong> Upon thermal detection, AI opens zenithal vents at the ETFE crown; the central atrium stack effect extracts smoke vertically, maintaining a smoke-free layer above 2.5 m across the entire ramp.</li>
+          <li><strong>EI-120 Compartmentation &amp; Step-Free Evacuation (&lt; 4 min):</strong> The 2.0 m radial landscaped corridors act as wet firebreaks between apartments. The continuous 8.0 m ramp and direct perimeter road exits allow full building evacuation without stairs or elevators in under 4 minutes.</li>
+        </ul>
+
+        <h2 id="sec-5" class="text-lg sm:text-xl font-extrabold text-slate-900 pb-2 mb-3 border-b border-slate-200 flex items-center gap-2.5">
+          <span class="bg-teal-700 text-white font-mono-tech text-xs px-2 py-1 rounded">05</span>
+          <span>Seismic Engineering (Men-Shin) &amp; Biome-Adaptive Foundations</span>
+        </h2>
+
+        <p class="text-xs sm:text-sm text-slate-700 mb-3 leading-relaxed">
+          The wide-base frustum-cone geometry (Ø 105 m) and low center of gravity are paired with critical-infrastructure seismic isolation (<strong>Eurocode 8 / Japanese Men-Shin Standard</strong>) to ensure immediate operational continuity after major earthquakes (&gt; 8.5 M<sub>w</sub>):
+        </p>
+
+        <ul class="list-disc pl-5 space-y-2 text-xs sm:text-sm text-slate-700">
+          <li><strong>Base Seismic Isolation:</strong> Lead-rubber elastomeric bearings (LRB) and triple friction pendulum isolators decouple the foundation from grade 0.0 m, reducing horizontal accelerations by up to 80%.</li>
+          <li><strong>Tuned Liquid Mass Damper (TMD):</strong> The water mass of the central pond and telescopic mast acts as a dynamic counterweight against seismic sway and hurricane-force wind gusts.</li>
+          <li><strong>Biome-Specific Foundations:</strong> Micropiles anchored in <em>Rock</em>; compensated cellular mat in <em>Sand</em>; damped lacustrine piles in <em>Lake</em>; and AI-ballasted semi-submersible caissons in <em>Sea</em> (canceling wave motion).</li>
+        </ul>
+      </div>
+
+      <div class="pt-3 mt-5 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
+        <span>Minimum Viable Pod (MVP) · Technical Document</span>
+        <span class="font-mono-tech font-bold text-teal-700">Page 5 of 7</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 6: SECTIONS 06 & 07 ==================== -->
+    <section id="sec-6" class="a4-sheet bg-white rounded-2xl p-6 sm:p-10 shadow-xl flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between border-b-2 border-teal-700 pb-2 mb-5 text-xs font-semibold uppercase tracking-wider text-slate-500">
+          <span>Technical Memorandum v3.0 · Minimum Viable Pod</span>
+          <span class="text-teal-700">06 · Extreme Cold | 07 · Acoustics &amp; Lighting</span>
+        </div>
+
+        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 pb-2 mb-3 border-b border-slate-200 flex items-center gap-2.5">
+          <span class="bg-teal-700 text-white font-mono-tech text-xs px-2 py-1 rounded">06</span>
+          <span>Extreme Cold Engineering: Snow, Ice &amp; Sub-Zero Temperatures</span>
+        </h2>
+
+        <p class="text-xs sm:text-sm text-slate-700 mb-3 leading-relaxed">
+          Engineered to <strong>Eurocode 1 (EN 1991-1-3)</strong>, <strong>ASCE 7-22</strong>, and <strong>TensiNet European Guidelines</strong> to withstand heavy snow loads and outdoor temperatures down to <strong>-30 °C</strong>:
+        </p>
+
+        <ul class="list-disc pl-5 space-y-2 text-xs sm:text-sm text-slate-700 mb-6">
+          <li><strong>5-Layer Pressurized ETFE Cushions:</strong> Deliver thermal insulation equivalent to triple glazing (R ≈ 4.8). During snowfall alerts, AI dynamically increases internal cushion pressure from 250 Pa to 750 Pa to maximize membrane stiffness.</li>
+          <li><strong>Active Warm-Air De-Icing:</strong> Inflation blowers inject recovered warm air from the heat pump loop inside the ETFE chambers, keeping the outer skin slightly above 0 °C so snow sheds cleanly via the fluoropolymer's ultra-low friction.</li>
+          <li><strong>Heated Perimeter Gutters &amp; Induction Track Tracing:</strong> Heated base channels melt shed snow directly into the central pond water loop, while the PV Sunflower tracks feature low-power induction heat tracing.</li>
+        </ul>
+
+        <h2 id="sec-7" class="text-lg sm:text-xl font-extrabold text-slate-900 pb-2 mb-3 border-b border-slate-200 flex items-center gap-2.5">
+          <span class="bg-teal-700 text-white font-mono-tech text-xs px-2 py-1 rounded">07</span>
+          <span>High-Performance Acoustics &amp; ICAO / IALA Obstruction Lighting</span>
+        </h2>
+
+        <ul class="list-disc pl-5 space-y-2 text-xs sm:text-sm text-slate-700">
+          <li><strong>Class III Acoustic Insulation (DIN 4109 / VDI 4100 — R'<sub>w</sub> ≥ 58 dB, L'<sub>n,w</sub> ≤ 44 dB):</strong> Specular films are micro-perforated over mineral-wool/aerogel backing cavities, eliminating atrium reverberation. Each residential pod rests on elastomeric vibration isolators, while the central pond provides natural biophonic masking (38–42 dB(A)).</li>
+          <li><strong>Aviation &amp; Marine Obstruction Marking (ICAO Annex 14 / EASA / IALA):</strong> Mast crown (+48.5 m) and zenithal nodes integrate GPS-synchronized red LED beacons; shielded grazing rib lighting complies with <em>Dark Sky</em> standards; and Sea Pods incorporate IALA marine beacons and passive radar reflectors.</li>
+        </ul>
+      </div>
+
+      <div class="pt-3 mt-5 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
+        <span>Minimum Viable Pod (MVP) · Technical Document</span>
+        <span class="font-mono-tech font-bold text-teal-700">Page 6 of 7</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 7: SECTION 08 ==================== -->
+    <section id="sec-8" class="a4-sheet bg-white rounded-2xl p-6 sm:p-10 shadow-xl flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between border-b-2 border-teal-700 pb-2 mb-5 text-xs font-semibold uppercase tracking-wider text-slate-500">
+          <span>Technical Memorandum v3.0 · Minimum Viable Pod</span>
+          <span class="text-teal-700">08 · Telecoms, Lightning &amp; Zero-Waste</span>
+        </div>
+
+        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 pb-2 mb-3 border-b border-slate-200 flex items-center gap-2.5">
+          <span class="bg-teal-700 text-white font-mono-tech text-xs px-2 py-1 rounded">08</span>
+          <span>Shielded Telecoms, Lightning &amp; Zero-Waste Systems</span>
+        </h2>
+
+        <h3 class="text-sm font-bold text-teal-800 mb-2">8.1 Optical Data, Fiber Radio/TV &amp; Cybersecurity (NIS2 / Baubiologie)</h3>
+        <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-700 mb-5">
+          <li><strong>Controlled Faraday Cage + FTTR + Li-Fi:</strong> The metallic reflective envelope attenuates external RF radiation by -40 to -60 dB. Inside, every room receives direct fiber optics (<em>Fiber to the Room</em>) paired with <strong>Li-Fi</strong> optical wireless networking modulated through the LED lighting (zero indoor RF radiation).</li>
+          <li><strong>Conventional Radio/TV over Fiber (RFoG) &amp; TETRA Emergency Grid:</strong> Rooftop terrestrial TV (DVB-T2), DAB+, and FM antennas distribute signals optically into every apartment. A passive leaky-feeder DAS network ensures mission-critical TETRA radio coverage for firefighters and emergency responders throughout the parking decks and atrium.</li>
+          <li><strong>Data Sovereignty &amp; Air-Gapped Building AI:</strong> Building management AI runs on redundant local Edge AI servers with zero external cloud dependency, physically air-gapped from resident internet networks and utilizing hardware-anonymized LiDAR/thermal sensors.</li>
+        </ul>
+
+        <h3 class="text-sm font-bold text-teal-800 mb-2">8.2 Lightning Protection (IEC 62305 Level I) &amp; Circular Economy</h3>
+        <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-700 mb-5">
+          <li><strong>Comprehensive Lightning Protection (99% Efficiency):</strong> The dome's titanium-aluminum rib grid and central mast form an equipotential Faraday cage with Early Streamer Emission (ESE) terminals rated up to 200 kA, routed to deep/submerged earthing meshes with cascaded Type 1+2+3 surge protection (SPD).</li>
+          <li><strong>Pneumatic Urban Waste Collection (Zero-Waste):</strong> Sealed 5-fraction chutes in the 2.0 m radial corridors silently vacuum waste to an underground optical sorting plant. Organic waste and prunings from the 16,400 m² indoor gardens feed odorless bioreactors producing backup biogas and nutrient-rich biochar/humus for the 4.0 m planters.</li>
+        </ul>
+
+        <div class="bg-teal-50 border-l-4 border-teal-700 rounded-r-xl p-4 text-xs sm:text-sm text-slate-700">
+          <div class="font-bold text-teal-800 mb-1">Technical Dossier Sign-Off — Version 3.0</div>
+          Prepared for technical review by architectural practices, structural engineering firms, and sustainable infrastructure investors. Companion document to the interactive 3D simulation (<code class="bg-white px-1.5 py-0.5 rounded font-mono-tech text-xs">biomimetic_pod_en.html</code>).
+        </div>
+      </div>
+
+      <div class="pt-3 mt-5 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
+        <span>Minimum Viable Pod (MVP) · Technical Document</span>
+        <span class="font-mono-tech font-bold text-teal-700">Page 7 of 7</span>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
+```
